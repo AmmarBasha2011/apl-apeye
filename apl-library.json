@@ -3,7 +3,7 @@
  "package": "apeye",
  "version": "1.0.0",
  "title": "مكتبة apeye للغة APL",
- "description": "مكتبة apeye للغة APL. كلمات عربية للغة APL تلف حزمة apeye.",
+ "description": "أدوات للتعامل مع الروابط والواجهات بأسماء عربية: تخزين الردود مؤقتاً وتحميلها ومسحها.",
  "entry": "apeye_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
